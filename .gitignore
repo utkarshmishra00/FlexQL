@@ -1,0 +1,23 @@
+# --- Build Artifacts ---
+build/
+bin/
+*.o
+*.so
+*.d
+*.a
+
+# --- Compiled Binaries ---
+flexqld
+flexql-cli
+perf_test
+benchmark_flexql
+test_api
+
+# --- IDE & System ---
+.vscode/
+.idea/
+.DS_Store
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
